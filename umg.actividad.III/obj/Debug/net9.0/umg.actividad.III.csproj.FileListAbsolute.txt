@@ -1,0 +1,15 @@
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\bin\Debug\net9.0\umg.actividad.III.exe
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\bin\Debug\net9.0\umg.actividad.III.deps.json
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\bin\Debug\net9.0\umg.actividad.III.runtimeconfig.json
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\bin\Debug\net9.0\umg.actividad.III.dll
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\bin\Debug\net9.0\umg.actividad.III.pdb
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\umg.actividad.III.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\umg.actividad.III.AssemblyInfoInputs.cache
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\umg.actividad.III.AssemblyInfo.cs
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\umg.actividad.III.csproj.CoreCompileInputs.cache
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\umg.actividad.III.sourcelink.json
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\umg.actividad.III.dll
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\refint\umg.actividad.III.dll
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\umg.actividad.III.pdb
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\umg.actividad.III.genruntimeconfig.cache
+C:\Users\diegu\Documents\2025\Programación 2\Activida 3\actividad3_progra2\umg.actividad.III\obj\Debug\net9.0\ref\umg.actividad.III.dll
